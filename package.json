@@ -1,0 +1,13 @@
+{
+  "name": "ondemand-query-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Injects agentIds into OnDemand chat query calls for voice-agent tools that cannot send JSON arrays.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
